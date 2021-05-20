@@ -1,6 +1,7 @@
-# Welcome to the flim.js wiki!
+# Flim is a library manager.
 
-Flim is a library manager.
+flim is designed to simplify the download of programs.  
+flim also provides a system for managing local flim repositories, which are designed for fast distribution of programs.  
 
-[Start guide]()  
-[What is flim.js for?]()  
+[Start guide](start.md)  
+[supported types of packages](specifications/types/Supported-types-of-packages.md)  
